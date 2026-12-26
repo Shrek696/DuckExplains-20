@@ -123,6 +123,7 @@ The lessons do not access your files, hardware or running applications.
 - [Part 19](https://shrek696.github.io/DuckExplains-19/): internet, IP addresses, DNS,
   routers and data packets
 - [Part 23](https://shrek696.github.io/DuckExplains-23/): password security
+- [Part 24](https://shrek696.github.io/DuckExplains-24/): how encryption works
 
 ---
 
