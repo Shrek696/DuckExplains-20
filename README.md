@@ -122,6 +122,7 @@ The lessons do not access your files, hardware or running applications.
   rows, columns, primary keys and foreign keys
 - [Part 19](https://shrek696.github.io/DuckExplains-19/): internet, IP addresses, DNS,
   routers and data packets
+- [Part 23](https://shrek696.github.io/DuckExplains-23/): password security
 
 ---
 
