@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck and the small pictures
+  3. Home button   back to the start page
+  4. Card 1        The duck wants to print a picture
+  5. Card 2        Driver = software that helps control hardware
+  6. Card 3        What devices use drivers?
+  7. Card 4        Working driver or missing driver?
+  8. Card 5        What helps the OS control a printer?
+  9. Card 6        Drivers help software communicate with hardware
+  10. Dots + arrow where you are, and the next card
+
+  Try it: change a question and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="What is a driver? Tap and swipe to learn.">
+  <meta name="theme-color" content="#000000">
+  <title>What is a driver?</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+
+    <g id="box-back">
+      <path class="box-inside" d="M72 204H328L360 246H40Z"/>
+      <path class="box-edge" d="M72 204H328L334 212H66Z"/>
+    </g>
+    <g id="box-front">
+      <path class="box-side" d="M40 240H360V366Q360 380 346 380H54Q40 380 40 366Z"/>
+      <path d="M40 336C130 356 270 356 360 336V366Q360 380 346 380H54Q40 380 40 366Z" fill="#000" opacity=".17"/>
+      <path class="box-edge" d="M34 240H366V252H34Z"/>
+      <path d="M130 278L272 272L275 338L133 344Z" fill="#fff"/>
+    </g>
+    <g id="box-lid">
+      <path class="box-edge" d="M72 200H328L372 238H28Z"/>
+      <path class="box-side" d="M28 238H372V268Q372 274 366 274H34Q28 274 28 268Z"/>
+      <path d="M28 262H372V268Q372 274 366 274H34Q28 274 28 268Z" fill="#000" opacity=".17"/>
+      <path d="M176 200H224L230 238V274H170V238Z" fill="#fff" opacity=".55"/>
+    </g>
+    <clipPath id="box-walls"><path d="M-400 -600H800V374H-400Z"/></clipPath>
+    <symbol id="desktop" viewBox="0 0 100 100"><rect x="4" y="8" width="92" height="66" rx="9" fill="#fff"/><rect x="11" y="15" width="78" height="52" rx="3" fill="#24262d"/><path d="M41 74H59L64 90H36Z" fill="#b9bcc4"/><path d="M28 92H72" stroke="#fff" stroke-width="7" stroke-linecap="round"/></symbol>
+    <symbol id="picture" viewBox="0 0 100 100"><rect x="4" y="12" width="92" height="76" rx="12" fill="#fff"/><rect x="13" y="21" width="74" height="58" rx="5" fill="#3fd8ff"/><circle cx="68" cy="37" r="9" fill="#ffd91a"/><path d="M13 74L37 42L56 66L66 55L87 76Q86 79 82 79H18Q13 79 13 74Z" fill="#ff3d7f"/></symbol>
+    <symbol id="printer" viewBox="0 0 100 100"><path d="M26 6H74V40H26Z" fill="#fff"/><path d="M35 16H65M35 26H56" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#b9bcc4" stroke-width="5"/><path d="M16 32H84Q95 32 95 43V72Q95 82 85 82H15Q5 82 5 72V43Q5 32 16 32Z" fill="#b9bcc4"/><path d="M5 68Q50 77 95 68V72Q95 82 85 82H15Q5 82 5 72Z" fill="#000" opacity=".17"/><path d="M16 32H84Q95 32 95 43V47H5V43Q5 32 16 32Z" fill="var(--accent)"/><rect x="19" y="59" width="62" height="12" rx="6" fill="#0b0d14"/><circle cx="82" cy="53" r="3.5" fill="#4fdc6b"/><circle cx="71" cy="53" r="3.5" fill="#ff4438"/></symbol>
+    <symbol id="keyboard" viewBox="0 0 100 100"><rect x="2" y="24" width="96" height="54" rx="9" fill="#fff"/><path d="M2 66Q50 73 98 66V69Q98 78 89 78H11Q2 78 2 69Z" fill="#000" opacity=".17"/><rect x="8.0" y="30" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="20.5" y="30" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="33.0" y="30" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="45.5" y="30" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="58.0" y="30" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="70.5" y="30" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="83" y="30" width="9" height="10" rx="2.5" fill="#ff4438"/><rect x="8.0" y="43" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="20.5" y="43" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="33.0" y="43" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="45.5" y="43" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="58.0" y="43" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="70.5" y="43" width="21.5" height="10" rx="2.5" fill="#4fdc6b"/><rect x="8" y="56" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="20.5" y="56" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="33" y="56" width="34" height="10" rx="2.5" fill="#24262d"/><rect x="70.5" y="56" width="9" height="10" rx="2.5" fill="#24262d"/><rect x="83" y="56" width="9" height="10" rx="2.5" fill="#24262d"/></symbol>
+    <symbol id="graphics" viewBox="0 0 100 100"><path d="M8 14V88" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#b9bcc4" stroke-width="8"/><path d="M12 20H88Q97 20 97 29V63Q97 72 88 72H12Z" fill="var(--accent)"/><path d="M12 62Q55 69 97 60V63Q97 72 88 72H12Z" fill="#000" opacity=".17"/><circle cx="35" cy="46" r="17" fill="#0b0d14"/><path d="M35 46Q34 36 41 34M35 46Q44 47 45 54M35 46Q29 52 22 48" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#b9bcc4" stroke-width="6"/><circle cx="35" cy="46" r="5" fill="#fff"/><circle cx="74" cy="46" r="17" fill="#0b0d14"/><path d="M74 46Q73 36 80 34M74 46Q83 47 84 54M74 46Q68 52 61 48" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#b9bcc4" stroke-width="6"/><circle cx="74" cy="46" r="5" fill="#fff"/><path d="M24 72H72V82H24Z" fill="#b9bcc4"/><path d="M32 72V82M40 72V82M48 72V82M56 72V82M64 72V82" stroke="#000" stroke-width="2" opacity=".25"/></symbol>
+    <symbol id="bridge" viewBox="0 0 100 100"><path d="M9 6H35Q41 6 41 12V28Q41 34 35 34H24L15 43V34H9Q3 34 3 28V12Q3 6 9 6Z" fill="#fff"/><path d="M65 6H91Q97 6 97 12V28Q97 34 91 34H85V43L76 34H65Q59 34 59 28V12Q59 6 65 6Z" fill="var(--accent)"/><circle cx="13" cy="20" r="4" fill="#24262d"/><path d="M22 20H32" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#24262d" stroke-width="7"/><path d="M68 14V26M78 14V26M88 14V26" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#0b0d14" stroke-width="5"/><path d="M45 20H54M51 16L55 20L51 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#fff" stroke-width="4"/><path d="M4 56Q50 38 96 56V94H82Q80 68 50 68Q20 68 18 94H4Z" fill="#cf8a48"/><path d="M4 86H18V94H4ZM82 86H96V94H82Z" fill="#000" opacity=".17"/><path d="M4 56Q50 38 96 56" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eab474" stroke-width="8"/><path d="M29 60V65M50 57V62M71 60V65" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#4a2810" stroke-width="4"/></symbol>
+  </defs>
+</svg>
+
+<a class="home-button" href="../index.html" aria-label="Start page">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11L12 4L20 11V20H14V14H10V20H4Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+</a>
+
+<main id="feed" tabindex="0" aria-label="Lesson: what is a driver?">
+
+  <section id="card-1">
+    <h1>The duck wants to print a picture</h1>
+    <svg class="scene" viewBox="0 0 400 224" aria-hidden="true">
+      <g class="hopper"><use href="#duck" x="-5" y="79" width="132" height="132"/></g><use href="#desktop" x="88" y="63" width="131" height="131"/><use href="#printer" x="255" y="55" width="147" height="147"/><g class="after"><g class="travel" style="--dx:91px;--dy:-47px;--wait:0s;--time:0.6s"><use href="#picture" x="131" y="90" width="54" height="54"/></g><g class="result"><text class="number-word" x="335" y="52" font-size="55" style="fill:currentColor">?</text></g></g>
+    </svg>
+    <button class="action-btn">Print</button>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-2">
+    <h2>Driver = software that helps control hardware</h2>
+    <svg class="scene" viewBox="0 0 400 231" aria-hidden="true">
+      <use href="#desktop" x="0" y="40" width="142" height="142"/><text class="number-word" x="71" y="109" font-size="33" style="fill:white">OS</text><g class="before"><use href="#printer" x="236" y="28" width="160" height="160"/></g><g class="after"><g class="appear"><use href="#bridge" x="134" y="3" width="111" height="111"/></g><g class="travel" style="--dx:176px;--dy:0px;--wait:0.24s;--time:0.6s"><circle cx="108" cy="96" r="11" fill="#fff" stroke="currentColor" stroke-width="5"/></g><use href="#printer" x="236" y="28" width="160" height="160"/><g class="print-paper"><rect x="280" y="132" width="72" height="76" rx="2" fill="white"/><use href="#duck" x="283" y="135" width="66" height="66"/></g><text class="number-word" x="190" y="151" font-size="27" style="fill:white">Driver</text></g>
+    </svg>
+    <button class="action-btn">Connect</button>
+    <p aria-live="polite">Your system often includes drivers.</p>
+  </section>
+
+  <section id="card-3">
+    <h2>What devices use drivers?</h2>
+    <div class="big-paper">
+      <button class="paper-line" data-side="0" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#printer" x="0" y="0" width="100" height="100"/></svg><b>Printer</b></button>
+      <button class="paper-line" data-side="1" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#keyboard" x="0" y="0" width="100" height="100"/></svg><b>Keyboard</b></button>
+      <button class="paper-line" data-side="2" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#graphics" x="0" y="0" width="100" height="100"/></svg><b>Graphics card</b></button>
+    </div>
+    <svg class="scene" viewBox="0 0 400 216" aria-hidden="true">
+      <g class="idle"><g class="hopper"><use href="#duck" x="100" y="0" width="198" height="198"/></g></g>
+      <g class="option o0"><path class="wire" d="M111 113H260" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" pathLength="1"/><g class="travel" style="--dx:149px;--dy:0px;--wait:0.2s;--time:0.6s"><circle cx="111" cy="113" r="11" fill="#fff" stroke="currentColor" stroke-width="5"/></g><use href="#desktop" x="0" y="40" width="142" height="142"/><text class="number-word" x="71" y="109" font-size="33" style="fill:white">OS</text><use href="#printer" x="236" y="28" width="160" height="160"/><g class="print-paper"><rect x="280" y="132" width="72" height="76" rx="2" fill="white"/><use href="#duck" x="283" y="135" width="66" height="66"/></g></g>
+      <g class="option o1"><path class="wire" d="M260 105H127" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" pathLength="1"/><g class="travel" style="--dx:-133px;--dy:0px;--wait:0.2s;--time:0.6s"><circle cx="260" cy="105" r="11" fill="#fff" stroke="currentColor" stroke-width="5"/></g><use href="#desktop" x="4" y="19" width="193" height="193"/><use href="#keyboard" x="208" y="36" width="191" height="191"/><g class="result"><text class="number-word" x="100" y="119" font-size="59" style="fill:white">A</text></g></g>
+      <g class="option o2"><path class="wire" d="M140 106H291" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" pathLength="1"/><g class="travel" style="--dx:151px;--dy:0px;--wait:0.2s;--time:0.6s"><circle cx="140" cy="106" r="11" fill="#fff" stroke="currentColor" stroke-width="5"/></g><use href="#graphics" x="0" y="26" width="159" height="159"/><use href="#desktop" x="191" y="7" width="205" height="205"/><g class="result"><use href="#picture" x="234" y="26" width="118" height="118"/></g></g>
+    </svg>
+    <p aria-live="polite">Tap all three</p>
+  </section>
+
+  <section id="card-4">
+    <h2>Working driver or missing driver?</h2>
+    <svg class="scene" viewBox="0 0 400 226" aria-hidden="true">
+      <g class="idle"><use href="#desktop" x="0" y="40" width="142" height="142"/><text class="number-word" x="71" y="109" font-size="33" style="fill:white">OS</text><use href="#printer" x="236" y="28" width="160" height="160"/></g>
+      <g class="option o0"><path class="wire" d="M94 105H289" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" pathLength="1"/><g class="travel" style="--dx:195px;--dy:0px;--wait:0.2s;--time:0.6s"><circle cx="94" cy="105" r="11" fill="#fff" stroke="currentColor" stroke-width="5"/></g><use href="#desktop" x="0" y="40" width="142" height="142"/><text class="number-word" x="71" y="109" font-size="33" style="fill:white">OS</text><use href="#printer" x="236" y="28" width="160" height="160"/><g class="print-paper"><rect x="280" y="132" width="72" height="76" rx="2" fill="white"/><use href="#duck" x="283" y="135" width="66" height="66"/></g></g>
+      <g class="option o1"><use href="#desktop" x="0" y="40" width="142" height="142"/><text class="number-word" x="71" y="109" font-size="33" style="fill:white">OS</text><use href="#printer" x="235" y="25" width="158" height="158"/><path d="M190 60L239 147H141Z" fill="#ffca45" stroke="#ffca45" stroke-width="10" stroke-linejoin="round"/><text class="number-word" x="190" y="137" font-size="59" style="fill:black">!</text></g>
+    </svg>
+    <div class="switch">
+      <button data-side="0" aria-pressed="false">Working</button>
+      <button data-side="1" aria-pressed="false">Missing compatible driver</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-5" class="box-closed">
+    <h2>What helps the OS control a printer?</h2>
+    <svg class="scene" viewBox="-80 -40 560 426" aria-hidden="true">
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="box-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <g class="flying-thing"><use href="#keyboard" x="-30" y="76" width="118" height="118"/></g>
+      <g class="flying-thing"><use href="#printer" x="66" y="-36" width="118" height="118"/></g>
+      <g class="flying-thing"><use href="#graphics" x="314" y="66" width="118" height="118"/></g>
+      <use href="#box-front"/>
+      <text class="number-word ink" x="203" y="323" font-size="42">?</text>
+      <g class="box-lid"><use href="#box-lid"/></g>
+    </svg>
+    <div class="answers side-by-side">
+      <button id="right-answer" data-feedback="Right! It helps control the hardware.">Driver</button>
+      <button id="wrong-answer" data-feedback="Nope. Wallpaper changes the background.">Wallpaper</button>
+    </div>
+    <p id="card-5-text" aria-live="polite"></p>
+  </section>
+
+  <section id="card-6">
+    <svg class="scene" viewBox="0 70 400 316" role="img" aria-label="A happy duck in its box">
+      <circle cx="200" cy="216" r="176"/>
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="happy-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <use href="#box-front"/>
+      <use href="#printer" x="169" y="275" width="64" height="64"/>
+    </svg>
+    <h2>Drivers help software communicate with hardware</h2>
+    <div class="last-buttons">
+      <a class="big-link" href="../index.html">All lessons</a>
+      <button id="play-again">Play again</button>
+    </div>
+    <small>Five operating system concepts learned!</small>
+  </section>
+
+</main>
+
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<button id="next-button" aria-label="Next">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>
